@@ -1,10 +1,11 @@
-pip install nump
-pip install pandas
-pip install streamlit
-pip install langchain-openai
-pip install langchain-community
-pip install-text-splitters
-pip install faiss-cpu
-pip install pdfplumber
-pip install python-dotenv
-pip install openai
+numpy
+pandas
+streamlit
+langchain
+langchain-community
+langchain-google-genai
+langchain-text-splitters
+faiss-cpu
+pdfplumber
+python-dotenv
+google-generativeai
